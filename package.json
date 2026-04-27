@@ -1,0 +1,13 @@
+{
+  "name": "every-donation-processor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internal donation queue – API + dashboard",
+  "scripts": {
+    "dev": "concurrently -n api,ui -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix server && npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
